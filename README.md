@@ -13,14 +13,12 @@ I created this project as part of my learning process to understand SQL concepts
 - View book records
 - Manage library data using SQL
 
-## 🛠️ Technologies Used
-
-- SQL
+## Technologies Used
 - MySQL
 - Command Prompt (CMD)
 
 output:
-## 📸 Project Screenshots
+##  Project Screenshots
 
 ![Screenshot 1](screenshots/1.png)
 
@@ -51,8 +49,3 @@ output:
 - Adding and retrieving records
 - Practising SQL queries through a practical project
 
-## Author
-
-Created as a learning project during my Python learning.
-
-**This is one of my practice projects as I continue learning and improving my programming skills.**
